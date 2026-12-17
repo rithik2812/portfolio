@@ -159,13 +159,16 @@
     .school strong { display: block; font: 700 13px/1.35 var(--display); }
     .school span { display: block; margin-top: 4px; color: var(--muted); font-size: 11px; line-height: 1.5; }
     .leadership {
-      display: flex; align-items: center; gap: 15px;
-      padding: 18px; background: var(--brown); color: white;
+      align-self: center;
+      min-height: 116px;
+      display: flex; align-items: center; gap: 17px;
+      padding: 22px 24px; background: var(--brown); color: white;
+      border-radius: 4px;
     }
     .leadership-logo {
-      width: 54px; height: 54px; flex: 0 0 54px;
-      object-fit: contain; display: block; padding: 4px;
-      background: #fff; border: 1px solid rgba(255,255,255,.42);
+      width: 66px; height: 66px; flex: 0 0 66px;
+      object-fit: contain; display: block; padding: 5px;
+      background: #fff; border: 0; border-radius: 5px;
     }
     .leadership strong { display: block; font: 700 15px var(--display); }
     .leadership span { display: block; margin-top: 4px; color: #e0d5cc; font-size: 12px; line-height: 1.55; }
@@ -318,7 +321,8 @@
 
     @media (max-width: 900px) {
       .hero-lower { grid-template-columns: 1fr; }
-      .leadership { min-height: 92px; }
+      .leadership { min-height: 104px; padding: 17px; gap: 13px; }
+      .leadership-logo { width: 58px; height: 58px; flex-basis: 58px; }
       .section-head, .entry { grid-template-columns: 1fr; gap: 10px; }
       .section-head { margin-bottom: 28px; }
       .split { gap: 42px; }
